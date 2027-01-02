@@ -1,3 +1,17 @@
+- repo: nix_unstable
+  srcname: vllm
+  visiblename: vllm
+  version: 0.36.0
+  origversion: null
+  status: unique
+  summary: High-throughput and memory-efficient inference and serving engine for LLMs
+  maintainers:
+    - raphael@megzari.com
+    - iam@lach.pw
+    - daniel.fahey+nixpkgs@pm.me
+    - nixpkgs-maintainer@lunnova.dev
+  licenses:
+    - Apache-2.0
 - repo: nix_stable_25_05
   srcname: vllm
   visiblename: vllm
@@ -43,20 +57,6 @@
   version: 0.34.0
   origversion: null
   status: outdated
-  summary: High-throughput and memory-efficient inference and serving engine for LLMs
-  maintainers:
-    - raphael@megzari.com
-    - iam@lach.pw
-    - daniel.fahey+nixpkgs@pm.me
-    - nixpkgs-maintainer@lunnova.dev
-  licenses:
-    - Apache-2.0
-- repo: nix_unstable
-  srcname: vllm
-  visiblename: vllm
-  version: 0.35.0
-  origversion: null
-  status: unique
   summary: High-throughput and memory-efficient inference and serving engine for LLMs
   maintainers:
     - raphael@megzari.com
